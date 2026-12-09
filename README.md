@@ -1,6 +1,6 @@
 <div align="center">
   <br>
-  <img src="ozzy_icon.png" width="160" alt="OzzyGram Logo" />
+  <img src="OzzyGramLOGO.png" width="160" alt="OzzyGram Logo" />
   <br><br>
   
   <h1>OzzyGram</h1>
@@ -9,6 +9,7 @@
   <br>
 
   [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/)
+  [![Status](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://t.me/OzzyGramReleases)
   [![License](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
   [![Telegram](https://img.shields.io/badge/Telegram-Main_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OzzyGram)
   [![Releases](https://img.shields.io/badge/Download-Releases-success?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OzzyGramReleases)
