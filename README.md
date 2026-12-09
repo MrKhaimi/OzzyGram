@@ -1,4 +1,3 @@
-# OzzyGram
 <div align="center">
   <br>
   <img src="ozzy_icon.png" width="160" alt="OzzyGram Logo" />
@@ -11,7 +10,7 @@
 
   [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/)
   [![License](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
-  [![Telegram](https://img.shields.io/badge/Telegram-Official_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ТВОЙ_КАНАЛ)
+  [![Telegram](https://img.shields.io/badge/Telegram-Official_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OzzyGram)
   [![Status](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://t.me/ТВОЙ_КАНАЛ)
 
 </div>
