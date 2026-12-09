@@ -4,20 +4,20 @@
   <br><br>
   
   <h1>OzzyGram</h1>
-  <p><b>Твой Telegram. Твои правила. Максимальная приватность.</b></p>
+  <p><b>БЫСТРО. СВОБОДНО. АНОНИМНО.</b></p>
 
   <br>
 
   [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/)
   [![License](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
-  [![Telegram](https://img.shields.io/badge/Telegram-Official_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OzzyGram)
-  [![Status](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://t.me/ТВОЙ_КАНАЛ)
+  [![Telegram](https://img.shields.io/badge/Telegram-Main_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OzzyGram)
+  [![Releases](https://img.shields.io/badge/Download-Releases-success?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OzzyGramReleases)
 
 </div>
 
 <br>
 
-> **OzzyGram** — это не просто очередной клиент Telegram. Это полностью переработанная среда для общения, созданная для тех, кто ценит свою приватность, скорость и уникальный дизайн. Мы взяли лучшие идеи open-source сообщества и добавили то, чего вы не найдете нигде.
+> **OzzyGram** — это не просто очередной клиент Telegram. Это полностью переработанная среда для общения, созданная для тех, кто ценит свою приватность, скорость и уникальный дизайн. Мы взяли лучшие идеи open-source сообщества и добавили то, чего вы не найдете нигде. Мы не собираем ваши данные и не следим за вами.
 
 ---
 
@@ -40,9 +40,9 @@
 
 <div align="center">
   <h3>📥 Загрузка и обновления</h3>
-  <p>Скачивайте свежие APK-файлы и следите за новостями только в нашем официальном канале.</p>
+  <p>Скачивайте свежие APK-файлы и следите за новостями только в наших официальных каналах.</p>
   
-  **[👉 ПЕРЕЙТИ В OZZYGRAM RELEASES 👈](https://t.me/ТВОЙ_КАНАЛ)**
+  **[👉 ПЕРЕЙТИ В OZZYGRAM RELEASES 👈](https://t.me/OzzyGramReleases)**
   
   <br>
   
