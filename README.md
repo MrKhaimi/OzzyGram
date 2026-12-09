@@ -1,6 +1,6 @@
 <div align="center">
   <br>
-  <img src="OzzyGramLOGO.png" width="160" alt="OzzyGram Logo" />
+  <img src="OzzyGramLOGO.png" width="350" alt="OzzyGram Logo" />
   <br><br>
   
   <h1>OzzyGram</h1>
